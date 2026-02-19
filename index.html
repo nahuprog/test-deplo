@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peluquería Don Santafe | Estética y Cuidado Canino</title>
+    <meta name="description"
+        content="Especialistas en estética y cuidado de perros en Santa Fe. Baños, cortes, spa y más.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-paw"></i>
+            <span>Don Santafe</span>
+        </div>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#services">Servicios</a></li>
+                <li><a href="#prices">Precios</a></li>
+                <li><a href="#gallery">Galería</a></li>
+                <li><a href="#about">Nosotros</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+            <button id="themeToggle" class="theme-toggle" aria-label="Cambiar tema">
+                <i class="fa-solid fa-sun"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <img src="https://placehold.co/1920x1080/FFDAB9/white?text=Dog+Spa+Banner" alt="Perro feliz en el spa"
+            class="hero-bg">
+        <div class="hero-content">
+            <h1>Peluquería Don Santafe</h1>
+            <p>Especialistas en estética y cuidado de perros, con más de 10 años de experiencia mimando a tu mejor
+                amigo.</p>
+            <br>
+            <a href="#contact" class="btn">Reservar Turno</a>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <h2>Nuestros Servicios</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fa-solid fa-scissors"></i>
+                <h3>Baño y Corte</h3>
+                <p>Lavado profundo con shampoo hipoalergénico y corte de raza o personalizado.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-hand-sparkles"></i>
+                <h3>Corte de Uñas</h3>
+                <p>Corte y limado cuidadoso para la salud y comodidad de tu mascota.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-ear-listen"></i>
+                <h3>Limpieza de Oídos</h3>
+                <p>Higiene auricular para prevenir infecciones y mantener sus oídos sanos.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-spa"></i>
+                <h3>Spa Canino</h3>
+                <p>Masajes relajantes y aromaterapia para consentirlos al máximo.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prices -->
+    <section id="prices">
+        <h2>Lista de Precios</h2>
+        <div class="price-list">
+            <div class="price-item">
+                <span class="price-name">Baño Completo</span>
+                <span class="price-value">$3500</span>
+            </div>
+            <div class="price-item">
+                <span class="price-name">Corte de Pelo (Incluye baño)</span>
+                <span class="price-value">$4000</span>
+            </div>
+            <div class="price-item">
+                <span class="price-name">Corte de Uñas</span>
+                <span class="price-value">$1500</span>
+            </div>
+            <div class="price-item">
+                <span class="price-name">Limpieza de Oídos</span>
+                <span class="price-value">$1200</span>
+            </div>
+            <div class="price-item">
+                <span class="price-name">Spa Canino (Adicional)</span>
+                <span class="price-value">$2000</span>
+            </div>
+            <div class="price-item">
+                <span class="price-name" style="color: var(--secondary-color);">PROMO: Baño + Corte + Uñas</span>
+                <span class="price-value">$5000</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery">
+        <h2>Nuestros Clientes Felices</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://placehold.co/600x400/88D8B0/white?text=Caniche+Feliz" alt="Corte Caniche">
+            </div>
+            <div class="gallery-item">
+                <img src="https://placehold.co/600x400/FFB347/white?text=Golden+Retriever" alt="Baño Golden">
+            </div>
+            <div class="gallery-item">
+                <img src="https://placehold.co/600x400/FFDAB9/white?text=Pug+Limpio" alt="Pug Spa">
+            </div>
+            <div class="gallery-item">
+                <img src="https://placehold.co/600x400/FFFDF5/text-color?text=Antes+y+Despues" alt="Antes y Después">
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h2>Sobre Nosotros</h2>
+        <div class="about-content">
+            <p>En <strong>Peluquería Don Santafe</strong>, nacimos hace más de una década con una misión simple: tratar
+                a cada perro como si fuera nuestro. Ubicados en el corazón de Santa Fe, nos hemos convertido en un
+                referente de confianza para los dueños de mascotas.</p>
+            <br>
+            <p>Nuestro equipo está formado por amantes de los animales capacitados profesionalmente:</p>
+            <ul style="list-style-position: inside; margin-top: 1rem;">
+                <li><strong>María López</strong> – Estilista Canina Senior</li>
+                <li><strong>Juan Pérez</strong> – Especialista en Baños y Spa</li>
+                <li><strong>Sofía García</strong> – Asistente Veterinaria y Peluquera</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contáctanos</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <div>
+                        <h4>Dirección</h4>
+                        <p>Av. Libertad 1450, Barrio Centro, Santa Fe, Argentina</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <h4>Teléfono</h4>
+                        <p>+54 342 456-7890</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>peluqueriadonsantafe@donsantafe.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <div>
+                        <h4>Horarios</h4>
+                        <p>Lunes a Sábado: 9:00 - 19:00</p>
+                    </div>
+                </div>
+            </div>
+
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Tu Nombre" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Tu Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="phone" placeholder="Tu Teléfono (Opcional)">
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="5" placeholder="¿En qué podemos ayudarte?" required></textarea>
+                </div>
+                <button type="submit" class="btn">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+        <p>&copy; 2026 Peluquería Don Santafe. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
